@@ -1,0 +1,1620 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumoriya Organic Agro Gold — Indoor Mushroom Farming Setup | Rajasthan</title>
+<meta name="description" content="Ghar se shuru karo mushroom farming — ₹70,000-90,000 kamaao har mahine. Oyster aur Cordyceps setup kits with 3-year buyback guarantee. 350+ units across Rajasthan. Free consultation: +91 93584 63311">
+<meta name="keywords" content="mushroom farming rajasthan, indoor mushroom setup kit, oyster mushroom farming, cordyceps militaris farming, mushroom buyback guarantee, sumoriya organic">
+<meta property="og:title" content="Sumoriya Organic — Indoor Mushroom Farming | 3 Saal Buyback Guarantee">
+<meta property="og:description" content="₹5 lakh invest karo, ₹75,000 har 45 din kamaao. Rajasthan mein 350+ proven units.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.jpg">
+<meta name="theme-color" content="#2D6A4F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   SUMORIYA ORGANIC — DESIGN SYSTEM
+   ============================================================ */
+:root{
+  --green:#2D6A4F;
+  --green-deep:#1B4332;
+  --green-light:#40916C;
+  --green-mist:#E7F0EB;
+  --gold:#D4A017;
+  --gold-deep:#B8860B;
+  --gold-light:#F4D03F;
+  --cream:#F8F4EF;
+  --cream-2:#F1EAE0;
+  --dark:#1A1A1A;
+  --muted:#5C5C56;
+  --white:#FFFFFF;
+  --line:rgba(27,67,50,.10);
+  --shadow:0 4px 24px rgba(0,0,0,0.08);
+  --shadow-lg:0 18px 50px rgba(27,67,50,0.16);
+  --radius:14px;
+  --radius-lg:22px;
+  --radius-btn:50px;
+  --maxw:1180px;
+  --ease:cubic-bezier(.16,.84,.44,1);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Poppins',system-ui,sans-serif;
+  color:var(--dark);
+  background:var(--cream);
+  line-height:1.65;
+  overflow-x:hidden;
+  font-weight:400;
+}
+h1,h2,h3,.display{font-family:'Anton',Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:.5px;text-transform:uppercase}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.section{padding:92px 0;position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:'Poppins';font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold-deep);margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);display:inline-block}
+.section-head{max-width:760px;margin-bottom:54px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-head.center .eyebrow::before{display:none}
+.section-head.center .eyebrow{justify-content:center}
+h2.title{font-size:clamp(2rem,5vw,3.4rem);color:var(--green-deep)}
+.lead{font-size:1.06rem;color:var(--muted);margin-top:16px;max-width:640px}
+.section-head.center .lead{margin-left:auto;margin-right:auto}
+.gold-text{color:var(--gold-deep)}
+.amount{font-variant-numeric:tabular-nums}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-family:'Poppins';font-weight:600;font-size:1rem;
+  padding:16px 30px;border-radius:var(--radius-btn);border:2px solid transparent;
+  cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s,color .25s;
+  text-align:center;line-height:1.2;
+}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:var(--gold);color:var(--green-deep);box-shadow:0 10px 26px rgba(212,160,23,.34)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(212,160,23,.46);background:var(--gold-light)}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 10px 26px rgba(45,106,79,.3)}
+.btn-green:hover{transform:translateY(-3px);background:var(--green-deep);box-shadow:0 16px 34px rgba(45,106,79,.42)}
+.btn-outline{background:transparent;color:var(--green-deep);border-color:var(--green)}
+.btn-outline:hover{background:var(--green);color:#fff;transform:translateY(-3px)}
+.btn-ghost-light{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost-light:hover{background:#fff;color:var(--green-deep);transform:translateY(-3px)}
+.btn-block{width:100%}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+.reveal.d4{transition-delay:.32s}.reveal.d5{transition-delay:.40s}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  transition:background .35s,box-shadow .35s,padding .35s;
+  padding:18px 0;
+}
+.nav.scrolled{background:rgba(248,244,239,.92);backdrop-filter:blur(12px);box-shadow:0 6px 24px rgba(27,67,50,.08);padding:11px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;flex:none}
+.brand .name{font-family:'Anton';font-size:1.32rem;color:var(--green-deep);line-height:.92;letter-spacing:.6px}
+.brand .tag{font-family:'Poppins';font-size:.6rem;font-weight:500;letter-spacing:.22em;color:var(--gold-deep);text-transform:uppercase;margin-top:3px}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-weight:500;font-size:.95rem;color:var(--dark);position:relative;padding:4px 0;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:width .28s var(--ease)}
+.nav-links a:hover,.nav-links a.active{color:var(--green-deep)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:14px}
+.nav-wa{padding:12px 22px;font-size:.92rem}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
+.hamburger span{width:26px;height:3px;background:var(--green-deep);border-radius:3px;transition:transform .3s,opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+.mobile-menu{
+  position:fixed;inset:0 0 0 auto;width:min(82%,340px);z-index:999;
+  background:var(--green-deep);padding:104px 30px 40px;
+  transform:translateX(100%);transition:transform .4s var(--ease);
+  display:flex;flex-direction:column;gap:8px;
+}
+.mobile-menu.open{transform:none;box-shadow:-20px 0 60px rgba(0,0,0,.4)}
+.mobile-menu a{color:#fff;font-size:1.15rem;font-weight:500;padding:13px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
+.mobile-menu .btn{margin-top:22px}
+.menu-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:998;opacity:0;visibility:hidden;transition:.35s}
+.menu-backdrop.show{opacity:1;visibility:visible}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{position:relative;padding:150px 0 90px;overflow:hidden;background:
+  radial-gradient(1200px 540px at 78% -8%,rgba(212,160,23,.10),transparent 60%),
+  linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;background:var(--green-mist);color:var(--green-deep);
+  font-weight:600;font-size:.82rem;padding:9px 18px;border-radius:50px;margin-bottom:24px;border:1px solid rgba(45,106,79,.16)}
+.hero-kicker .dot{width:9px;height:9px;border-radius:50%;background:var(--green-light);box-shadow:0 0 0 4px rgba(64,145,108,.22);animation:pulseDot 2s infinite}
+@keyframes pulseDot{50%{box-shadow:0 0 0 8px rgba(64,145,108,0)}}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.6rem);color:var(--green-deep)}
+.hero h1 .line2{color:var(--dark)}
+.hero h1 .earn{display:block;margin-top:8px;font-size:clamp(1.7rem,3.6vw,2.7rem)}
+.hero h1 .earn b{color:var(--gold-deep)}
+.hero-sub{font-size:1.12rem;color:var(--muted);margin:26px 0 32px;max-width:540px}
+.hero-sub b{color:var(--green-deep);font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:15px}
+.trust-bar{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px}
+.trust-bar .ti{display:inline-flex;align-items:center;gap:9px;font-size:.92rem;font-weight:500;color:var(--dark)}
+.trust-bar .ti svg{width:20px;height:20px;color:var(--green-light);flex:none}
+
+/* hero animation on load */
+.hero-anim{opacity:0;transform:translateX(-26px);animation:heroIn .8s var(--ease) forwards}
+.hero-anim.a1{animation-delay:.05s}.hero-anim.a2{animation-delay:.18s}.hero-anim.a3{animation-delay:.3s}
+.hero-anim.a4{animation-delay:.42s}.hero-anim.a5{animation-delay:.54s}
+@keyframes heroIn{to{opacity:1;transform:none}}
+.hero-art-wrap{opacity:0;transform:scale(.94);animation:artIn 1s var(--ease) .35s forwards}
+@keyframes artIn{to{opacity:1;transform:none}}
+.hero-art{width:100%;height:auto;filter:drop-shadow(0 30px 60px rgba(27,67,50,.28))}
+.hero-art .float-a{animation:floaty 5.5s ease-in-out infinite}
+.hero-art .float-b{animation:floaty 6.5s ease-in-out infinite .8s}
+.hero-art .spore{animation:rise 7s linear infinite}
+.hero-art .spore.s2{animation-duration:9s;animation-delay:1.5s}
+.hero-art .spore.s3{animation-duration:8s;animation-delay:3s}
+@keyframes floaty{50%{transform:translateY(-9px)}}
+@keyframes rise{0%{opacity:0;transform:translateY(0)}15%{opacity:.8}100%{opacity:0;transform:translateY(-60px)}}
+
+/* counters */
+.counters{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:34px 22px;box-shadow:var(--shadow)}
+.counter{text-align:center;position:relative}
+.counter:not(:last-child)::after{content:"";position:absolute;right:-9px;top:14%;height:72%;width:1px;background:var(--line)}
+.counter .num{font-family:'Anton';font-size:clamp(2.1rem,4vw,2.9rem);color:var(--green);line-height:1}
+.counter .num .pre{color:var(--gold-deep)}
+.counter .lbl{font-size:.84rem;color:var(--muted);font-weight:500;margin-top:8px}
+
+/* ============================================================
+   MARQUEE TICKER
+   ============================================================ */
+.ticker{background:var(--green-deep);color:var(--gold-light);overflow:hidden;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.ticker-track{display:flex;white-space:nowrap;will-change:transform;animation:marquee 34s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track span{display:inline-flex;align-items:center;padding:15px 0;font-weight:500;font-size:1rem;letter-spacing:.01em}
+.ticker-track .sep{padding:0 26px;color:var(--gold);opacity:.7}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ============================================================
+   PROBLEM / PAIN
+   ============================================================ */
+.pain{background:var(--cream)}
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.pain-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;gap:18px;align-items:flex-start;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.pain-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(212,160,23,.4)}
+.pain-ic{width:52px;height:52px;flex:none;border-radius:14px;background:var(--green-mist);display:grid;place-items:center;color:var(--green)}
+.pain-ic svg{width:28px;height:28px}
+.pain-card p{font-size:1.04rem;color:var(--dark);font-weight:500}
+.pain-transition{margin-top:42px;text-align:center;background:linear-gradient(135deg,var(--green) 0%,var(--green-deep) 100%);
+  color:#fff;border-radius:var(--radius-lg);padding:40px 34px;box-shadow:var(--shadow-lg)}
+.pain-transition p{font-size:clamp(1.1rem,2.4vw,1.5rem);font-weight:500;max-width:760px;margin:0 auto;line-height:1.5}
+.pain-transition b{color:var(--gold-light)}
+
+/* ============================================================
+   STEPS / HOW IT WORKS
+   ============================================================ */
+.steps{background:#fff}
+.steps-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:step}
+.step{position:relative;padding:30px 22px;border-radius:var(--radius);background:var(--cream);border:1px solid var(--line);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.step:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);background:#fff}
+.step .step-no{font-family:'Anton';font-size:1rem;color:#fff;background:var(--gold);width:40px;height:40px;border-radius:50%;
+  display:grid;place-items:center;margin-bottom:18px;box-shadow:0 6px 16px rgba(212,160,23,.4)}
+.step .step-ic{width:34px;height:34px;color:var(--green);margin-bottom:14px}
+.step h3{font-size:1.06rem;color:var(--green-deep);margin-bottom:9px;letter-spacing:.3px}
+.step p{font-size:.9rem;color:var(--muted)}
+.step.highlight{background:linear-gradient(160deg,var(--green) 0%,var(--green-deep) 100%);border-color:transparent}
+.step.highlight h3{color:#fff}.step.highlight p{color:rgba(255,255,255,.82)}.step.highlight .step-ic{color:var(--gold-light)}
+
+/* ============================================================
+   PRODUCTS
+   ============================================================ */
+.products{background:var(--cream)}
+.prod-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.prod{background:#fff;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.prod:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
+.prod.premium{border:2px solid var(--gold)}
+.prod-top{padding:30px 30px 22px;color:#fff;position:relative;overflow:hidden}
+.prod-top.oyster{background:linear-gradient(140deg,var(--green-light) 0%,var(--green) 60%,var(--green-deep) 100%)}
+.prod-top.cordy{background:linear-gradient(140deg,#3a7a5c 0%,var(--green-deep) 55%,#0f2c1e 100%)}
+.prod-top .pattern{position:absolute;inset:0;opacity:.16;background-image:radial-gradient(circle,#fff 1.4px,transparent 1.4px);background-size:20px 20px}
+.prod-badge{position:relative;display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--green-deep);
+  font-weight:600;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;padding:7px 15px;border-radius:50px;margin-bottom:18px}
+.prod-badge svg{width:15px;height:15px}
+.prod-top h3{position:relative;font-size:1.7rem;letter-spacing:.4px}
+.prod-tagline{position:relative;font-style:italic;font-size:.96rem;color:rgba(255,255,255,.85);margin-top:8px}
+.price-block{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.price-cell{background:#fff;padding:20px;text-align:center}
+.price-cell .k{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.price-cell .v{font-family:'Anton';font-size:1.55rem;color:var(--green-deep);margin-top:5px;letter-spacing:.3px}
+.price-cell.accent .v{color:var(--gold-deep)}
+.price-annual{text-align:center;padding:14px;background:var(--green-mist);font-weight:600;color:var(--green-deep);font-size:.95rem}
+.prod-body{padding:28px 30px;flex:1;display:flex;flex-direction:column}
+.prod-body h4{font-family:'Poppins';font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-deep);margin-bottom:14px}
+.incl{display:flex;flex-direction:column;gap:11px;margin-bottom:24px}
+.incl li{display:flex;gap:11px;align-items:flex-start;font-size:.95rem;color:var(--dark)}
+.incl li svg{width:20px;height:20px;color:var(--green-light);flex:none;margin-top:2px}
+.incl li.star{font-weight:600}
+.incl li.star svg{color:var(--gold)}
+.best-for{background:var(--cream);border-radius:12px;padding:18px 20px;margin-bottom:24px}
+.best-for .bf-title{font-weight:600;font-size:.85rem;color:var(--green-deep);margin-bottom:9px}
+.best-for ul{display:flex;flex-direction:column;gap:6px}
+.best-for li{font-size:.9rem;color:var(--muted);padding-left:18px;position:relative}
+.best-for li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.prod .btn{margin-top:auto}
+.roi-teaser{margin-top:30px;text-align:center;background:#fff;border:1px dashed var(--gold);border-radius:var(--radius-lg);padding:34px}
+.roi-teaser p{font-size:clamp(1rem,2.2vw,1.3rem);font-weight:500;color:var(--green-deep);max-width:720px;margin:0 auto;line-height:1.6}
+.roi-teaser b{color:var(--gold-deep)}
+
+/* ============================================================
+   GUARANTEE (certificate look)
+   ============================================================ */
+.guarantee{background:linear-gradient(160deg,var(--green-deep) 0%,#0d2419 100%);color:#fff;position:relative;overflow:hidden}
+.guarantee::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(212,160,23,.15) 1.5px,transparent 1.5px);background-size:26px 26px;opacity:.5}
+.g-inner{position:relative;display:grid;grid-template-columns:1fr 320px;gap:54px;align-items:center}
+.g-left .eyebrow{color:var(--gold-light)}
+.g-left .eyebrow::before{background:var(--gold-light)}
+.guarantee h2{font-size:clamp(2.1rem,5vw,3.6rem);color:#fff}
+.guarantee h2 b{color:var(--gold-light)}
+.g-sub{font-size:1.12rem;color:rgba(255,255,255,.82);margin:20px 0 36px;max-width:560px}
+.g-pillars{display:flex;flex-direction:column;gap:16px;margin-bottom:34px}
+.g-pillar{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
+  border-radius:14px;padding:18px 20px}
+.g-pillar .gi{width:46px;height:46px;flex:none;border-radius:12px;background:rgba(212,160,23,.16);display:grid;place-items:center;color:var(--gold-light)}
+.g-pillar .gi svg{width:25px;height:25px}
+.g-pillar h3{font-family:'Poppins';font-weight:600;font-size:1.04rem;color:var(--gold-light);text-transform:none;letter-spacing:0;margin-bottom:4px}
+.g-pillar p{font-size:.92rem;color:rgba(255,255,255,.78)}
+/* seal/certificate */
+.seal-card{background:linear-gradient(180deg,#fffdf6 0%,#fdf3d8 100%);border-radius:var(--radius-lg);
+  padding:34px 26px;text-align:center;color:var(--green-deep);box-shadow:0 30px 70px rgba(0,0,0,.4);border:1px solid rgba(212,160,23,.5)}
+.seal{width:140px;height:140px;margin:0 auto 18px;position:relative}
+.seal svg{width:100%;height:100%}
+.seal .spin{transform-origin:center;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal-card .sc-3{font-family:'Anton';font-size:2.6rem;color:var(--gold-deep);line-height:1}
+.seal-card .sc-l{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--green);margin-top:4px}
+.seal-card .sc-d{font-size:.82rem;color:var(--muted);margin-top:14px;line-height:1.5}
+.founder-quote{position:relative;background:rgba(212,160,23,.1);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;
+  padding:24px 26px;max-width:620px;margin-bottom:30px}
+.founder-quote p{font-size:1.15rem;font-style:italic;color:#fff;line-height:1.5}
+.founder-quote .by{display:block;font-style:normal;font-weight:600;color:var(--gold-light);font-size:.92rem;margin-top:14px}
+
+/* ============================================================
+   USP GRID
+   ============================================================ */
+.usp{background:#fff}
+.usp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.usp-card{padding:30px;border-radius:var(--radius);border:1px solid var(--line);background:var(--cream);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.usp-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);background:#fff;border-color:rgba(212,160,23,.4)}
+.usp-ic{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--green) 0%,var(--green-deep) 100%);
+  display:grid;place-items:center;color:var(--gold-light);margin-bottom:18px}
+.usp-ic svg{width:30px;height:30px}
+.usp-card h3{font-size:1.12rem;color:var(--green-deep);margin-bottom:10px;letter-spacing:.3px}
+.usp-card p{font-size:.93rem;color:var(--muted)}
+
+/* ============================================================
+   CALCULATOR
+   ============================================================ */
+.calc{background:var(--cream)}
+.calc-box{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);overflow:hidden;border:1px solid var(--line);
+  display:grid;grid-template-columns:1fr 1.15fr}
+.calc-controls{padding:42px}
+.calc-tabs{display:flex;gap:8px;background:var(--cream);padding:6px;border-radius:50px;margin-bottom:30px}
+.calc-tab{flex:1;border:0;background:none;cursor:pointer;font-family:'Poppins';font-weight:600;font-size:.95rem;
+  padding:13px;border-radius:50px;color:var(--muted);transition:.25s;display:flex;align-items:center;justify-content:center;gap:8px}
+.calc-tab.active{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(45,106,79,.3)}
+.calc-tab svg{width:18px;height:18px}
+.calc-label{font-weight:600;font-size:.92rem;color:var(--green-deep);margin-bottom:6px;display:flex;justify-content:space-between;align-items:flex-end}
+.calc-label .unitval{font-family:'Anton';font-size:1.5rem;color:var(--gold-deep)}
+.calc-sub{font-size:.84rem;color:var(--muted);margin-bottom:20px}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:50px;
+  background:linear-gradient(90deg,var(--green) var(--p,10%),var(--cream-2) var(--p,10%));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--gold);
+  border:4px solid #fff;box-shadow:0 4px 12px rgba(212,160,23,.5);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--gold);border:4px solid #fff;cursor:pointer}
+.range-scale{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-top:8px}
+.calc-note{font-size:.82rem;color:var(--muted);margin-top:26px;background:var(--cream);border-radius:12px;padding:14px 16px;line-height:1.5}
+.calc-results{background:linear-gradient(165deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;padding:42px;display:flex;flex-direction:column}
+.calc-results h3{font-family:'Poppins';font-weight:600;text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gold-light);margin-bottom:22px}
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1}
+.res-cell{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:20px}
+.res-cell .rk{font-size:.8rem;color:rgba(255,255,255,.72);font-weight:500}
+.res-cell .rv{font-family:'Anton';font-size:clamp(1.4rem,3vw,1.9rem);color:var(--gold-light);margin-top:6px;letter-spacing:.3px}
+.res-cell.big{grid-column:span 2;background:rgba(212,160,23,.16);border-color:rgba(212,160,23,.4)}
+.res-cell.big .rv{color:#fff;font-size:clamp(1.7rem,4vw,2.4rem)}
+.calc-results .btn{margin-top:22px}
+
+/* ============================================================
+   TRAINING
+   ============================================================ */
+.training{background:#fff}
+.train-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.train-card{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.train-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.train-head{padding:28px 30px;color:#fff;display:flex;align-items:center;gap:16px}
+.train-head.live{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-deep) 100%)}
+.train-head.online{background:linear-gradient(135deg,var(--green-light) 0%,var(--green-deep) 100%)}
+.train-head .th-ic{width:50px;height:50px;border-radius:12px;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.train-head .th-ic svg{width:28px;height:28px;color:#fff}
+.train-head h3{font-size:1.4rem;color:#fff;letter-spacing:.3px}
+.train-head.live h3{color:var(--green-deep)}
+.train-head.live .th-ic svg{color:var(--green-deep)}
+.train-body{padding:28px 30px;flex:1;display:flex;flex-direction:column;background:#fff}
+.train-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.train-meta .chip{background:var(--cream);border:1px solid var(--line);border-radius:50px;padding:7px 15px;font-size:.84rem;font-weight:500;color:var(--green-deep)}
+.train-body p{font-size:.95rem;color:var(--muted);margin-bottom:22px}
+.train-body p b{color:var(--green-deep);font-weight:600}
+.train-card .btn{margin-top:auto}
+.train-footer{margin-top:34px;text-align:center;font-size:clamp(1.1rem,2.4vw,1.45rem);font-weight:600;color:var(--green-deep)}
+.train-footer b{color:var(--gold-deep)}
+
+/* ============================================================
+   TESTIMONIALS
+   ============================================================ */
+.testi{background:var(--cream)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi-card{background:#fff;border-radius:var(--radius-lg);padding:32px;border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column}
+.stars{display:flex;gap:3px;margin-bottom:18px}
+.stars svg{width:20px;height:20px;color:var(--gold)}
+.testi-card blockquote{font-size:1rem;color:var(--dark);line-height:1.65;flex:1;font-style:italic}
+.testi-person{display:flex;align-items:center;gap:14px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.avatar{width:48px;height:48px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:'Anton';font-size:1.15rem;color:#fff}
+.testi-person .pn{font-weight:600;color:var(--green-deep);font-size:.98rem}
+.testi-person .pl{font-size:.84rem;color:var(--muted)}
+
+/* ============================================================
+   CITIES
+   ============================================================ */
+.cities{background:#fff;text-align:center}
+.city-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-bottom:30px}
+.city-chip{display:inline-flex;align-items:center;gap:9px;background:var(--green-mist);border:1px solid rgba(45,106,79,.18);
+  color:var(--green-deep);font-weight:600;padding:13px 26px;border-radius:50px;font-size:1.02rem;
+  transition:transform .25s var(--ease),background .25s,color .25s}
+.city-chip:hover{transform:translateY(-4px);background:var(--green);color:#fff}
+.city-chip svg{width:18px;height:18px}
+.cities .note{color:var(--muted);max-width:620px;margin:0 auto;font-size:1rem}
+.cities .note b{color:var(--green-deep)}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq{background:var(--cream)}
+.faq-list{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .3s,border-color .3s}
+.faq-item.open{box-shadow:var(--shadow-lg);border-color:rgba(212,160,23,.4)}
+.faq-q{width:100%;text-align:left;background:none;border:0;cursor:pointer;padding:22px 24px;display:flex;
+  align-items:center;justify-content:space-between;gap:18px;font-family:'Poppins';font-weight:600;font-size:1.04rem;color:var(--green-deep)}
+.faq-q .qicon{width:30px;height:30px;flex:none;border-radius:50%;background:var(--green-mist);display:grid;place-items:center;
+  color:var(--green);transition:transform .35s var(--ease),background .3s}
+.faq-q .qicon svg{width:18px;height:18px}
+.faq-item.open .qicon{transform:rotate(45deg);background:var(--gold);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.faq-a p{padding:0 24px 24px;color:var(--muted);font-size:.98rem;line-height:1.7}
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.about-copy p{font-size:1.04rem;color:var(--muted);margin-bottom:18px;line-height:1.8}
+.about-copy p b{color:var(--green-deep)}
+.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.about-stat{background:var(--cream);border-radius:14px;padding:22px;text-align:center;border:1px solid var(--line)}
+.about-stat .n{font-family:'Anton';font-size:2rem;color:var(--green)}
+.about-stat .l{font-size:.84rem;color:var(--muted);font-weight:500;margin-top:4px}
+.about-founder{background:linear-gradient(160deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:var(--radius-lg);
+  padding:42px 38px;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.about-founder .quote-mark{font-family:'Anton';font-size:6rem;color:rgba(212,160,23,.3);line-height:.6;position:absolute;top:24px;right:28px}
+.about-founder blockquote{font-size:1.3rem;font-style:italic;line-height:1.55;position:relative;margin-bottom:24px}
+.about-founder .who{display:flex;align-items:center;gap:16px;position:relative}
+.about-founder .who .av{width:56px;height:56px;border-radius:50%;background:var(--gold);display:grid;place-items:center;
+  font-family:'Anton';font-size:1.3rem;color:var(--green-deep)}
+.about-founder .who .n{font-weight:600;color:var(--gold-light);font-size:1.05rem}
+.about-founder .who .r{font-size:.88rem;color:rgba(255,255,255,.75)}
+
+/* ============================================================
+   CONTACT / FINAL CTA + LEAD FORM
+   ============================================================ */
+.contact{background:linear-gradient(160deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(212,160,23,.13) 1.5px,transparent 1.5px);background-size:28px 28px;opacity:.55}
+.contact-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start}
+.contact-left .eyebrow{color:var(--gold-light)}.contact-left .eyebrow::before{background:var(--gold-light)}
+.contact h2{font-size:clamp(2.3rem,5.4vw,3.8rem);color:#fff}
+.contact h2 b{color:var(--gold-light)}
+.contact-sub{font-size:1.12rem;color:rgba(255,255,255,.85);margin:20px 0 30px;max-width:520px}
+.magic-box{background:rgba(212,160,23,.13);border:1px solid rgba(212,160,23,.4);border-radius:var(--radius);padding:24px 26px;margin-bottom:28px}
+.magic-box .ml{font-size:.85rem;color:rgba(255,255,255,.8);margin-bottom:6px}
+.magic-box .mt{font-family:'Anton';font-size:1.5rem;color:var(--gold-light);letter-spacing:1px}
+.magic-box .mt small{font-family:'Poppins';font-size:.9rem;font-weight:500;color:#fff;display:block;margin-top:6px;letter-spacing:0}
+.reassure{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.reassure .ri{display:flex;align-items:center;gap:10px;font-size:.98rem;font-weight:500}
+.reassure .ri svg{width:21px;height:21px;color:var(--gold-light);flex:none}
+.contact-direct{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px 28px;font-size:.96rem;color:rgba(255,255,255,.85)}
+.contact-direct a{color:var(--gold-light);font-weight:600}
+.contact-direct span{display:inline-flex;align-items:center;gap:8px}
+.contact-direct svg{width:18px;height:18px}
+
+/* form card */
+.lead-card{background:#fff;border-radius:var(--radius-lg);padding:36px;box-shadow:0 30px 70px rgba(0,0,0,.35);color:var(--dark)}
+.lead-card h3{font-family:'Poppins';font-weight:700;text-transform:none;letter-spacing:0;font-size:1.4rem;color:var(--green-deep);margin-bottom:6px}
+.lead-card .lc-sub{color:var(--muted);font-size:.94rem;margin-bottom:24px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;font-size:.85rem;color:var(--green-deep);margin-bottom:7px}
+.field label .req{color:#c0392b}
+.field input,.field select,.field textarea{width:100%;font-family:'Poppins';font-size:.96rem;padding:13px 15px;
+  border:1.5px solid var(--line);border-radius:11px;background:var(--cream);color:var(--dark);transition:border-color .2s,background .2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green);background:#fff;outline:none}
+.field textarea{resize:vertical;min-height:84px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-err{color:#c0392b;font-size:.82rem;margin-top:5px;display:none}
+.field.invalid input,.field.invalid select{border-color:#c0392b}
+.field.invalid .form-err{display:block}
+.lead-card .btn{margin-top:8px}
+.form-status{font-size:.85rem;text-align:center;margin-top:14px;color:var(--muted)}
+.lead-success{text-align:center;padding:18px 0}
+.lead-success .ok-ic{width:78px;height:78px;border-radius:50%;background:var(--green-mist);display:grid;place-items:center;margin:0 auto 18px;color:var(--green)}
+.lead-success .ok-ic svg{width:42px;height:42px}
+.lead-success h3{font-size:1.4rem;color:var(--green-deep);margin-bottom:10px}
+.lead-success p{color:var(--muted);margin-bottom:22px;font-size:.98rem}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer{background:#0d2419;color:rgba(255,255,255,.78);padding:60px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:40px;padding-bottom:44px}
+.footer .brand .name{color:#fff}
+.footer .f-about{margin-top:18px;font-size:.92rem;max-width:330px;line-height:1.7}
+.footer h4{font-family:'Poppins';font-weight:600;color:#fff;font-size:1rem;margin-bottom:18px;text-transform:none;letter-spacing:0}
+.footer .f-links{display:flex;flex-direction:column;gap:10px}
+.footer .f-links a{font-size:.93rem;transition:color .2s}
+.footer .f-links a:hover{color:var(--gold-light)}
+.f-contact{font-size:.93rem;line-height:1.9}
+.f-contact a{color:var(--gold-light)}
+.f-contact .btn{margin-top:16px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:22px 0;text-align:center;font-size:.84rem;color:rgba(255,255,255,.55)}
+
+/* ============================================================
+   FLOATING BUTTONS
+   ============================================================ */
+.float-wa{position:fixed;bottom:24px;right:24px;z-index:900;width:60px;height:60px;border-radius:50%;
+  background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.5);
+  transition:transform .25s var(--ease)}
+.float-wa:hover{transform:scale(1.08)}
+.float-wa svg{width:32px;height:32px;color:#fff}
+.float-wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;z-index:-1;animation:ring 2.2s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.8);opacity:0}}
+.float-wa .tip{position:absolute;right:72px;top:50%;transform:translateY(-50%);background:var(--green-deep);color:#fff;
+  font-size:.82rem;font-weight:500;padding:8px 14px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s}
+.float-wa:hover .tip{opacity:1}
+.float-call{position:fixed;bottom:24px;left:24px;z-index:900;width:56px;height:56px;border-radius:50%;
+  background:var(--gold);display:none;place-items:center;box-shadow:0 10px 26px rgba(212,160,23,.5);transition:transform .25s var(--ease)}
+.float-call:hover{transform:scale(1.08)}
+.float-call svg{width:27px;height:27px;color:var(--green-deep)}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:980px){
+  .nav-links,.nav-wa{display:none}
+  .hamburger{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-art-wrap{max-width:460px;margin:0 auto;order:-1}
+  .g-inner{grid-template-columns:1fr;gap:40px}
+  .seal-card{max-width:360px;margin:0 auto}
+  .calc-box{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr;gap:40px}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .steps-grid{grid-template-columns:repeat(2,1fr)}
+  .usp-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .section{padding:64px 0}
+  .counters{grid-template-columns:repeat(2,1fr);gap:26px 12px}
+  .counter:nth-child(2)::after,.counter:not(:last-child)::after{display:none}
+  .pain-grid{grid-template-columns:1fr}
+  .prod-grid{grid-template-columns:1fr}
+  .usp-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .train-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:34px}
+  .float-call{display:grid}
+  .field-row{grid-template-columns:1fr}
+  .lead-card,.calc-controls,.calc-results{padding:28px 22px}
+}
+@media (max-width:480px){
+  .steps-grid{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none}
+  .ticker-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================= NAV ============================= -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#home" class="brand" aria-label="Sumoriya Organic home">
+      <!-- logo mark -->
+      <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="#2D6A4F"/>
+        <path d="M24 13c-6.6 0-12 4.2-12 9.4 0 1 .8 1.6 1.9 1.6h20.2c1.1 0 1.9-.6 1.9-1.6C36 17.2 30.6 13 24 13Z" fill="#F4D03F"/>
+        <rect x="21.6" y="23.5" width="4.8" height="12" rx="2.4" fill="#F8F4EF"/>
+        <circle cx="19" cy="20" r="1.5" fill="#2D6A4F"/><circle cx="29" cy="20" r="1.5" fill="#2D6A4F"/><circle cx="24" cy="18" r="1.5" fill="#2D6A4F"/>
+      </svg>
+      <span>
+        <span class="name">SUMORIYA ORGANIC</span>
+        <span class="tag">Agro Gold India Pvt Ltd</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#how">How It Works</a>
+      <a href="#training">Training</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-gold nav-wa" href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 6.3A8 8 0 0 0 4.9 17l-1 3.6 3.7-1A8 8 0 1 0 17.6 6.3Zm-5.6 12.2c-1.2 0-2.4-.3-3.4-.9l-.2-.1-2.2.6.6-2.1-.2-.2a6.6 6.6 0 1 1 5.4 2.7Zm3.7-4.9c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1a5.4 5.4 0 0 1-2.6-2.3c-.2-.3.2-.3.5-1 .1-.1 0-.3 0-.4l-.6-1.4c-.2-.4-.3-.3-.5-.3h-.4c-.1 0-.4.1-.6.3-.7.7-.6 1.7 0 2.9a8.8 8.8 0 0 0 3.4 3c1.5.6 1.8.5 2.2.5.4 0 1.2-.5 1.4-1 .2-.5.2-.9.1-1Z"/></svg>
+        WhatsApp Karo
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-backdrop" id="backdrop"></div>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#how">How It Works</a>
+  <a href="#training">Training</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a class="btn btn-gold" href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener">WhatsApp Karo</a>
+</nav>
+
+<!-- ============================= HERO ============================= -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="hero-kicker hero-anim a1"><span class="dot"></span> Rajasthan Ki Trusted Mushroom Farming Company</span>
+      <h1>
+        <span class="hero-anim a2">Ghar Se Shuru Karo</span><br>
+        <span class="line2 hero-anim a2">Mushroom Farming</span>
+        <span class="earn hero-anim a3">Aur Kamaao <b>₹70,000&ndash;₹90,000</b>/Maah</span>
+      </h1>
+      <p class="hero-sub hero-anim a3">
+        Rajasthan mein <b>350+ units</b> pehle se chal rahi hain. Aapka setup hum karte hain,
+        aapka mushroom hum khareedenge. <b>3 Saal Ki Buyback Guarantee</b> — guaranteed income.
+      </p>
+      <div class="hero-ctas hero-anim a4">
+        <a class="btn btn-gold" href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 6.3A8 8 0 0 0 4.9 17l-1 3.6 3.7-1A8 8 0 1 0 17.6 6.3Zm-5.6 12.2c-1.2 0-2.4-.3-3.4-.9l-.2-.1-2.2.6.6-2.1-.2-.2a6.6 6.6 0 1 1 5.4 2.7Zm3.7-4.9c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1a5.4 5.4 0 0 1-2.6-2.3c-.2-.3.2-.3.5-1 .1-.1 0-.3 0-.4l-.6-1.4c-.2-.4-.3-.3-.5-.3h-.4c-.1 0-.4.1-.6.3-.7.7-.6 1.7 0 2.9a8.8 8.8 0 0 0 3.4 3c1.5.6 1.8.5 2.2.5.4 0 1.2-.5 1.4-1 .2-.5.2-.9.1-1Z"/></svg>
+          Abhi WhatsApp Karo
+        </a>
+        <a class="btn btn-outline" href="#products">Products Dekho</a>
+      </div>
+      <div class="trust-bar hero-anim a5">
+        <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> 350+ Units Installed</span>
+        <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> 3 Saal Buyback Guarantee</span>
+        <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Rajasthan Mein Proven</span>
+      </div>
+    </div>
+
+    <!-- HERO ILLUSTRATION (custom SVG grow-room) -->
+    <div class="hero-art-wrap">
+      <svg class="hero-art" viewBox="0 0 480 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Indoor mushroom farming grow room illustration">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#40916C"/><stop offset="1" stop-color="#1B4332"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="78%" cy="8%" r="70%">
+            <stop offset="0" stop-color="#F4D03F" stop-opacity=".55"/><stop offset="100%" stop-color="#F4D03F" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FFFDF6"/><stop offset="1" stop-color="#E9DCC0"/>
+          </linearGradient>
+          <linearGradient id="shelf" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#D9C9A8"/><stop offset="1" stop-color="#B89A6A"/>
+          </linearGradient>
+          <linearGradient id="cordy" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F4D03F"/><stop offset="1" stop-color="#D4A017"/>
+          </linearGradient>
+        </defs>
+
+        <!-- panel -->
+        <rect x="10" y="10" width="460" height="440" rx="26" fill="url(#bg)"/>
+        <rect x="10" y="10" width="460" height="440" rx="26" fill="url(#glow)"/>
+
+        <!-- grow light -->
+        <g class="float-a">
+          <rect x="120" y="34" width="240" height="12" rx="6" fill="#F8F4EF" opacity=".9"/>
+          <rect x="150" y="46" width="180" height="6" rx="3" fill="#F4D03F" opacity=".85"/>
+          <line x1="170" y1="20" x2="170" y2="34" stroke="#F8F4EF" stroke-width="2" opacity=".5"/>
+          <line x1="310" y1="20" x2="310" y2="34" stroke="#F8F4EF" stroke-width="2" opacity=".5"/>
+        </g>
+
+        <!-- spores -->
+        <circle class="spore s1" cx="120" cy="380" r="3" fill="#F4D03F" opacity=".7"/>
+        <circle class="spore s2" cx="250" cy="400" r="2.5" fill="#FFFDF6" opacity=".7"/>
+        <circle class="spore s3" cx="360" cy="390" r="3" fill="#F4D03F" opacity=".7"/>
+
+        <!-- ===== SHELF 1 (oyster clusters) ===== -->
+        <g class="float-b">
+          <rect x="60" y="150" width="360" height="16" rx="5" fill="url(#shelf)"/>
+          <rect x="60" y="166" width="360" height="6" fill="#7d6238" opacity=".5"/>
+          <!-- oyster cluster left -->
+          <g transform="translate(120,150)">
+            <ellipse cx="0" cy="-2" rx="34" ry="20" fill="url(#cap)" transform="rotate(-12)"/>
+            <ellipse cx="14" cy="-16" rx="28" ry="16" fill="url(#cap)" transform="rotate(6)"/>
+            <ellipse cx="-16" cy="-15" rx="24" ry="14" fill="#F3E9D2" transform="rotate(-22)"/>
+            <ellipse cx="2" cy="-30" rx="22" ry="13" fill="url(#cap)"/>
+            <path d="M-26 0 Q0 -6 26 0" stroke="#C9B68C" stroke-width="1" fill="none" opacity=".6"/>
+          </g>
+          <!-- oyster cluster right -->
+          <g transform="translate(300,150)">
+            <ellipse cx="0" cy="-2" rx="36" ry="21" fill="url(#cap)" transform="rotate(10)"/>
+            <ellipse cx="-16" cy="-16" rx="28" ry="16" fill="url(#cap)" transform="rotate(-8)"/>
+            <ellipse cx="18" cy="-15" rx="24" ry="14" fill="#F3E9D2" transform="rotate(20)"/>
+            <ellipse cx="-2" cy="-31" rx="22" ry="13" fill="url(#cap)"/>
+          </g>
+        </g>
+
+        <!-- ===== SHELF 2 (oyster + cordyceps tray) ===== -->
+        <g class="float-a">
+          <rect x="60" y="300" width="360" height="16" rx="5" fill="url(#shelf)"/>
+          <rect x="60" y="316" width="360" height="6" fill="#7d6238" opacity=".5"/>
+          <!-- oyster cluster -->
+          <g transform="translate(135,300)">
+            <ellipse cx="0" cy="-2" rx="34" ry="20" fill="url(#cap)" transform="rotate(-8)"/>
+            <ellipse cx="16" cy="-15" rx="26" ry="15" fill="url(#cap)" transform="rotate(8)"/>
+            <ellipse cx="-15" cy="-15" rx="22" ry="13" fill="#F3E9D2" transform="rotate(-20)"/>
+            <ellipse cx="2" cy="-28" rx="20" ry="12" fill="url(#cap)"/>
+          </g>
+          <!-- cordyceps tray -->
+          <g transform="translate(300,300)">
+            <rect x="-46" y="-26" width="92" height="26" rx="6" fill="#2D6A4F"/>
+            <rect x="-46" y="-26" width="92" height="8" rx="4" fill="#225a41"/>
+            <!-- spindles -->
+            <g>
+              <rect x="-34" y="-58" width="7" height="34" rx="3.5" fill="url(#cordy)"/>
+              <rect x="-22" y="-64" width="7" height="40" rx="3.5" fill="url(#cordy)"/>
+              <rect x="-10" y="-54" width="7" height="30" rx="3.5" fill="url(#cordy)"/>
+              <rect x="3"  y="-66" width="7" height="42" rx="3.5" fill="url(#cordy)"/>
+              <rect x="15" y="-56" width="7" height="32" rx="3.5" fill="url(#cordy)"/>
+              <rect x="27" y="-62" width="7" height="38" rx="3.5" fill="url(#cordy)"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- floating value badge -->
+        <g class="float-b" transform="translate(330,200)">
+          <rect x="-10" y="-22" width="120" height="44" rx="22" fill="#F4D03F"/>
+          <text x="50" y="6" text-anchor="middle" font-family="Anton, sans-serif" font-size="20" fill="#1B4332">₹75,000+</text>
+        </g>
+
+        <!-- mist -->
+        <ellipse cx="160" cy="170" rx="90" ry="14" fill="#fff" opacity=".07"/>
+        <ellipse cx="300" cy="320" rx="90" ry="14" fill="#fff" opacity=".07"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- COUNTERS -->
+  <div class="wrap">
+    <div class="counters reveal" id="counters">
+      <div class="counter"><div class="num"><span data-count="350">0</span><span class="pre">+</span></div><div class="lbl">Units Installed</div></div>
+      <div class="counter"><div class="num"><span data-count="3">0</span></div><div class="lbl">Years Guarantee</div></div>
+      <div class="counter"><div class="num"><span data-count="6">0</span></div><div class="lbl">Cities Covered</div></div>
+      <div class="counter"><div class="num"><span class="pre">₹</span><span data-count="75000">0</span><span class="pre">+</span></div><div class="lbl">Monthly Earnings</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= TICKER ============================= -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="ticker">
+    <span>
+      🌿 Rajasthan mein 350+ units successfully chal rahi hain <i class="sep">•</i>
+      🏆 3 Saal Ki Buyback Guarantee <i class="sep">•</i>
+      📍 Jaipur · Sikar · Nagaur · Alwar · Ajmer · Tonk <i class="sep">•</i>
+      💰 ₹75,000 per 45 days — Oyster Kit <i class="sep">•</i>
+      💎 ₹85,000 per 30 days — Cordyceps Kit <i class="sep">•</i>
+      📞 Call / WhatsApp: +91 93584 63311 <i class="sep">•</i>
+    </span>
+  </div>
+</div>
+
+<!-- ============================= PAIN ============================= -->
+<section class="section pain">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Pehchaante Ho?</span>
+      <h2 class="title">Kya Aap Bhi Yahi Soch Rahe Ho?</h2>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card reveal">
+        <div class="pain-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 7v6m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <p>Job mein itni mehnat, lekin salary kabhi kaafi nahi lagti.</p>
+      </div>
+      <div class="pain-card reveal d1">
+        <div class="pain-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <p>Farming karna chahte ho lekin traditional crops mein loss hi loss hai.</p>
+      </div>
+      <div class="pain-card reveal d2">
+        <div class="pain-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <p>Paisa invest karna chahte ho lekin safe aur guaranteed option nahi mil raha.</p>
+      </div>
+      <div class="pain-card reveal d3">
+        <div class="pain-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0" stroke-linecap="round"/><path d="M12 14v-1" stroke-linecap="round"/></svg></div>
+        <p>Side business start karna chahte ho lekin koi guide karne wala nahi.</p>
+      </div>
+    </div>
+    <div class="pain-transition reveal">
+      <p>Agar aap inme se koi bhi feel kar rahe ho — toh Sumoriya ka indoor mushroom farming model <b>exactly aapke liye bana hai.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= HOW IT WORKS ============================= -->
+<section class="section steps" id="how">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">5 Simple Steps</span>
+      <h2 class="title">Sumoriya Ke Saath Shuru Karo</h2>
+      <p class="lead">Free consultation se leke buyback tak — har step par hum aapke saath. Akele kuch nahi karna padega.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step reveal">
+        <div class="step-no">1</div>
+        <svg class="step-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 11a5 5 0 1 0-5 5h5a3 3 0 0 0 0-6Z" opacity=".4"/><path d="M8 14a5 5 0 1 1 5-5" stroke-linecap="round"/><circle cx="8" cy="9" r="2.5"/></svg>
+        <h3>Free Consultation</h3>
+        <p>Hum samjhenge aapki situation, budget aur space. Koi commitment nahi.</p>
+      </div>
+      <div class="step reveal d1">
+        <div class="step-no">2</div>
+        <svg class="step-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21V8l9-5 9 5v13M3 13h18M3 17h18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Setup Installation</h3>
+        <p>Experts aapke location par complete indoor unit lagayenge — machinery, racks, humidity system.</p>
+      </div>
+      <div class="step reveal d2">
+        <div class="step-no">3</div>
+        <svg class="step-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V6a2 2 0 0 1 2-2h7l3 3v12M4 19a2 2 0 0 0 2 2h12V9" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9h4M8 13h6" stroke-linecap="round"/></svg>
+        <h3>Training</h3>
+        <p>Hands-on training: growing, harvesting, quality control. Online + offline dono.</p>
+      </div>
+      <div class="step reveal d3">
+        <div class="step-no">4</div>
+        <svg class="step-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22c5-4 8-7 8-12a8 8 0 1 0-16 0c0 5 3 8 8 12Z" opacity=".4"/><path d="M12 11c3-2 4-4 4-4M12 11c-3-2-4-4-4-4" stroke-linecap="round"/></svg>
+        <h3>You Grow</h3>
+        <p>Aap mushrooms ugaao. Hum raw materials supply karte rahenge throughout.</p>
+      </div>
+      <div class="step highlight reveal d4">
+        <div class="step-no">5</div>
+        <svg class="step-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>We Buy Back</h3>
+        <p>Aapka harvest hum khud khareedenge — <strong>3 saal tak.</strong> Market dhundne ki zaroorat nahi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PRODUCTS ============================= -->
+<section class="section products" id="products">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Two Premium Kits</span>
+      <h2 class="title">Humare Do Setup Kits</h2>
+      <p class="lead">Aapke goals aur budget ke hisaab se chuno. Dono ke saath 3 saal ki buyback guarantee.</p>
+    </div>
+    <div class="prod-grid">
+
+      <!-- OYSTER -->
+      <article class="prod reveal">
+        <div class="prod-top oyster">
+          <div class="pattern"></div>
+          <span class="prod-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c5-4 8-7 8-12a8 8 0 1 0-16 0c0 5 3 8 8 12Z"/></svg> Beginner Friendly</span>
+          <h3>Oyster Mushroom Setup Kit</h3>
+          <p class="prod-tagline">Shuruwaat karo — safe aur proven model ke saath</p>
+        </div>
+        <div class="price-block">
+          <div class="price-cell"><div class="k">Investment</div><div class="v">₹5–7 Lakh</div></div>
+          <div class="price-cell accent"><div class="k">Expected Return</div><div class="v">₹75,000<small style="font-family:Poppins;font-size:.7rem;color:var(--muted);display:block;font-weight:500">/ 45 Days</small></div></div>
+        </div>
+        <div class="price-annual">Annual Projection: ~₹6 Lakh+</div>
+        <div class="prod-body">
+          <h4>Kit Mein Kya Milega</h4>
+          <ul class="incl">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Complete Indoor Setup (machinery + racks + humidity + lighting)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Premium Oyster Spawn (raw material)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Step-by-step Training (online + offline)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Ongoing Consultation Support</li>
+            <li class="star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> 3-Year Buyback Guarantee</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Dedicated Account Manager</li>
+          </ul>
+          <div class="best-for">
+            <div class="bf-title">Best For</div>
+            <ul>
+              <li>Farmers &amp; landowners</li>
+              <li>Salaried log jo side income chahte hain</li>
+              <li>First-time agri-investors</li>
+              <li>400–800 sq ft space available</li>
+            </ul>
+          </div>
+          <a class="btn btn-green btn-block" href="https://wa.me/919358463311?text=OYSTER%20KIT" target="_blank" rel="noopener">Oyster Kit Ke Baare Mein Baat Karo</a>
+        </div>
+      </article>
+
+      <!-- CORDYCEPS -->
+      <article class="prod premium reveal d2">
+        <div class="prod-top cordy">
+          <div class="pattern"></div>
+          <span class="prod-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 1 5 5-1 7 6-3 6 3-1-7 5-5-7-1z"/></svg> Premium Medicinal</span>
+          <h3>Cordyceps Militaris Setup Kit</h3>
+          <p class="prod-tagline">High-value medicinal mushroom — premium returns</p>
+        </div>
+        <div class="price-block">
+          <div class="price-cell"><div class="k">Investment</div><div class="v">₹10 Lakh</div></div>
+          <div class="price-cell accent"><div class="k">Expected Return</div><div class="v">₹85,000<small style="font-family:Poppins;font-size:.7rem;color:var(--muted);display:block;font-weight:500">/ 30 Days</small></div></div>
+        </div>
+        <div class="price-annual">Annual Projection: ~₹10 Lakh+</div>
+        <div class="prod-body">
+          <h4>Kit Mein Kya Milega</h4>
+          <ul class="incl">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Lab-Grade Indoor Setup (climate-controlled)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Premium Cordyceps Culture + Substrate</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Specialized Technical Training</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Nutraceutical-Grade Quality Support</li>
+            <li class="star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> 3-Year Buyback Guarantee</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Priority Support &amp; Expert Access</li>
+          </ul>
+          <div class="best-for">
+            <div class="bf-title">Best For</div>
+            <ul>
+              <li>Business owners with capital to deploy</li>
+              <li>Doctors &amp; healthcare professionals</li>
+              <li>Investors seeking high-return agri assets</li>
+              <li>Premium medicinal crop business chahne wale</li>
+            </ul>
+          </div>
+          <a class="btn btn-gold btn-block" href="https://wa.me/919358463311?text=CORDYCEPS%20KIT" target="_blank" rel="noopener">Cordyceps Kit Ke Baare Mein Baat Karo</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="roi-teaser reveal">
+      <p>₹5 Lakh invest karo, <b>₹75,000 har 45 din</b> mein kamaao. ₹10 Lakh invest karo, <b>₹85,000 har 30 din</b> mein kamaao.<br>3 saal ki guaranteed buyback — aapka paisa surakshit hai.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= GUARANTEE ============================= -->
+<section class="section guarantee">
+  <div class="wrap g-inner">
+    <div class="g-left">
+      <span class="eyebrow">#1 Trust Builder</span>
+      <h2>India Ki Sabse Strong<br><b>Buyback Guarantee</b></h2>
+      <p class="g-sub">Hum sirf setup nahi karte — hum aapka mushroom <b style="color:#fff">3 saal tak khud khareedenge.</b></p>
+      <div class="g-pillars">
+        <div class="g-pillar reveal">
+          <div class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22c6-2.5 8-6 8-11V5l-8-3-8 3v6c0 5 2 8.5 8 11Z"/><path d="m9 12 2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h3>3 Saal Ki Commitment</h3><p>Hamare saath written contract hota hai. Aap grow karo, hum khareedenge.</p></div>
+        </div>
+        <div class="g-pillar reveal d1">
+          <div class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8 12 3l9 5v8l-9 5-9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8" stroke-linejoin="round"/></svg></div>
+          <div><h3>No Market Risk</h3><p>Aapko koi buyer dhundna nahi. Koi negotiate nahi. Direct pickup hamare taraf se.</p></div>
+        </div>
+        <div class="g-pillar reveal d2">
+          <div class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l4 4v14H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v4h4M9 13h6M9 17h4" stroke-linecap="round"/></svg></div>
+          <div><h3>Written Agreement</h3><p>Sab kuch likha hua. Transparent. No hidden conditions.</p></div>
+        </div>
+      </div>
+      <div class="founder-quote reveal">
+        <p>"Aapka kaam sirf mushroom ugaana hai. Baaki sab kaam hamara."</p>
+        <span class="by">— Surendra Dodwariya, Founder, Sumoriya Organic</span>
+      </div>
+      <a class="btn btn-gold" href="https://wa.me/919358463311?text=Guarantee%20ke%20baare%20mein%20jaanna%20hai" target="_blank" rel="noopener">Guarantee Ke Baare Mein Poochho</a>
+    </div>
+
+    <!-- SEAL / CERTIFICATE -->
+    <div class="seal-card reveal d1">
+      <div class="seal">
+        <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g class="spin">
+            <circle cx="70" cy="70" r="66" fill="none" stroke="#D4A017" stroke-width="2" stroke-dasharray="3 5"/>
+          </g>
+          <circle cx="70" cy="70" r="56" fill="none" stroke="#2D6A4F" stroke-width="2"/>
+          <circle cx="70" cy="70" r="50" fill="#2D6A4F"/>
+          <path d="M70 34 78 56 100 56 82 70 89 92 70 78 51 92 58 70 40 56 62 56Z" fill="#F4D03F"/>
+          <path d="m62 70 6 6 12-12" stroke="#2D6A4F" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="sc-3">3 SAAL</div>
+      <div class="sc-l">Buyback Guarantee</div>
+      <div class="sc-d">Written contract ke saath. Aapka harvest, guaranteed buyer. Registered Pvt Ltd company.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= USP ============================= -->
+<section class="section usp">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Why Sumoriya</span>
+      <h2 class="title">Sirf Equipment Nahi — Puri Journey Mein Aapka Partner</h2>
+    </div>
+    <div class="usp-grid">
+      <div class="usp-card reveal">
+        <div class="usp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 21h8M12 17v4M6 4h12v4a6 6 0 0 1-12 0V4Z"/><path d="M18 5h2a2 2 0 0 1 0 4 4 4 0 0 1-2 .5M6 5H4a2 2 0 0 0 0 4 4 4 0 0 0 2 .5" stroke-linecap="round"/></svg></div>
+        <h3>350+ Successful Units</h3>
+        <p>Rajasthan mein 350+ indoor units install ho chuke hain. Ye sirf ek number nahi — ye aapke jaise logon ki kahaniyan hain.</p>
+      </div>
+      <div class="usp-card reveal d1">
+        <div class="usp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 1-9 9 9 9 0 0 1-8-5M3 12a9 9 0 0 1 9-9 9 9 0 0 1 8 5" stroke-linecap="round"/><path d="M16 8h5V3M8 16H3v5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>3-Saal Buyback</h3>
+        <p>Aapka harvest hum khud khareedenge — tin saal tak. Market risk zero. Income guaranteed.</p>
+      </div>
+      <div class="usp-card reveal d2">
+        <div class="usp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22c5-4 8-7 8-12a8 8 0 1 0-16 0c0 5 3 8 8 12Z"/><path d="M12 11c3-2 4-5 4-5M12 11c-3-2-4-5-4-5" stroke-linecap="round"/></svg></div>
+        <h3>End-to-End Solution</h3>
+        <p>Setup se leke harvesting tak — machinery, training, raw material, buyback — sab ek hi company se.</p>
+      </div>
+      <div class="usp-card reveal">
+        <div class="usp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Rajasthan Mein Proven</h3>
+        <p>Jaipur, Sikar, Nagaur, Alwar, Ajmer, Tonk — har sheher mein humara network hai.</p>
+      </div>
+      <div class="usp-card reveal d1">
+        <div class="usp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke-linecap="round"/></svg></div>
+        <h3>Expert Support Always</h3>
+        <p>Akele nahi chhodenge. Dedicated support team — call, WhatsApp, on-site visit.</p>
+      </div>
+      <div class="usp-card reveal d2">
+        <div class="usp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1h6c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>No Experience Needed</h3>
+        <p>Pehle se koi experience nahi chahiye. Hum sab sikhate hain — theory aur practical dono.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CALCULATOR ============================= -->
+<section class="section calc">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Income Calculator</span>
+      <h2 class="title">Apna Monthly Income Calculate Karo</h2>
+      <p class="lead">Kit chuno, units set karo — aur dekho aap kitna kama sakte ho.</p>
+    </div>
+    <div class="calc-box reveal">
+      <div class="calc-controls">
+        <div class="calc-tabs" role="tablist">
+          <button class="calc-tab active" data-kit="oyster" role="tab" aria-selected="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c5-4 8-7 8-12a8 8 0 1 0-16 0c0 5 3 8 8 12Z"/></svg> Oyster Kit
+          </button>
+          <button class="calc-tab" data-kit="cordy" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9 9l-7 1 5 5-1 7 6-3 6 3-1-7 5-5-7-1z"/></svg> Cordyceps Kit
+          </button>
+        </div>
+        <div class="calc-label"><span>Kitne Units?</span><span class="unitval" id="unitVal">1</span></div>
+        <p class="calc-sub" id="kitNote">Oyster: 1 unit = ₹75,000 har 45 din. (~₹50,000 per month per unit)</p>
+        <input type="range" id="unitRange" min="1" max="10" value="1" aria-label="Number of units">
+        <div class="range-scale"><span>1 unit</span><span>10 units</span></div>
+        <p class="calc-note" id="calcNote">Ye sirf estimated projections hain — actual earnings higher bhi ho sakti hain depending on scale.</p>
+      </div>
+      <div class="calc-results">
+        <h3 id="resTitle">Oyster Kit — Estimated Earnings</h3>
+        <div class="res-grid">
+          <div class="res-cell"><div class="rk" id="rk1">Har 45 Din</div><div class="rv amount" id="rv1">₹75,000</div></div>
+          <div class="res-cell"><div class="rk" id="rk2">Har Mahina</div><div class="rv amount" id="rv2">₹50,000</div></div>
+          <div class="res-cell"><div class="rk" id="rk3">Har Saal</div><div class="rv amount" id="rv3">₹6,00,000</div></div>
+          <div class="res-cell big"><div class="rk" id="rk4">3 Saal Total Earnings</div><div class="rv amount" id="rv4">₹18,00,000</div></div>
+        </div>
+        <a class="btn btn-gold btn-block" id="calcCta" href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener">Apna Unit Book Karo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= TRAINING ============================= -->
+<section class="section training" id="training">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Sumoriya Training Program</span>
+      <h2 class="title">Seekho, Samjho, Kamaao</h2>
+      <p class="lead">Setup se pehle ya saath-saath — poora business model sikho experts se.</p>
+    </div>
+    <div class="train-grid">
+      <div class="train-card reveal">
+        <div class="train-head live">
+          <div class="th-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 8a5 5 0 0 0-10 0v3l-2 4h14l-2-4Z"/><circle cx="9" cy="20" r="2"/><circle cx="15" cy="20" r="2"/><path d="M3 10c-1 1-1 3 0 4M21 10c1 1 1 3 0 4" stroke-linecap="round"/></svg></div>
+          <h3>Live Classroom Training</h3>
+        </div>
+        <div class="train-body">
+          <div class="train-meta">
+            <span class="chip">₹10,000–₹15,000</span>
+            <span class="chip">2-Day Intensive</span>
+            <span class="chip">JAGRUTI City Tour</span>
+          </div>
+          <p>Jaipur + other Rajasthan cities. <b>Kya seekhoge:</b> full setup process, growing techniques, harvesting, quality control, business model aur buyback process — sab hands-on.</p>
+          <a class="btn btn-green btn-block" href="https://wa.me/919358463311?text=TRAINING" target="_blank" rel="noopener">Training Book Karo</a>
+        </div>
+      </div>
+      <div class="train-card reveal d1">
+        <div class="train-head online">
+          <div class="th-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M10 10l3 1.5-3 1.5z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Online Training</h3>
+        </div>
+        <div class="train-body">
+          <div class="train-meta">
+            <span class="chip">Self-Paced</span>
+            <span class="chip">Video + Live Q&amp;A</span>
+            <span class="chip">Pan-India</span>
+          </div>
+          <p>Ghar baithe seekho. <b>Flexible modules</b> with live doubt-clearing sessions. Kahin se bhi access — pure India mein available.</p>
+          <a class="btn btn-outline btn-block" href="https://wa.me/919358463311?text=Online%20Training%20ke%20baare%20mein%20poochna%20hai" target="_blank" rel="noopener">Online Training Ke Baare Mein Poochho</a>
+        </div>
+      </div>
+    </div>
+    <p class="train-footer reveal">1000+ log pehle se seekh chuke hain. <b>Aap kab shuru kar rahe ho?</b></p>
+  </div>
+</section>
+
+<!-- ============================= TESTIMONIALS ============================= -->
+<section class="section testi">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Real Stories</span>
+      <h2 class="title">Unki Kahaniyan — Jo Pehle Aapki Jagah The</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+        </div>
+        <blockquote>"Mujhe pehle darr tha ki investment safe rahegi ya nahi. Sumoriya ki buyback guarantee ne mujhe confident kar diya. Aaj mera Oyster unit Jaipur mein chal raha hai aur 45 din mein ₹70,000+ aa raha hai."</blockquote>
+        <div class="testi-person">
+          <div class="avatar" style="background:#2D6A4F">RK</div>
+          <div><div class="pn">Ramesh K.</div><div class="pl">Oyster Unit · Jaipur</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal d1">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+        </div>
+        <blockquote>"Main ek doctor hoon — mujhe ek passive income chahiye thi jo medical practice ke saath chal sake. Cordyceps kit perfect nikla. Return on investment bohot achha hai."</blockquote>
+        <div class="testi-person">
+          <div class="avatar" style="background:#D4A017">PS</div>
+          <div><div class="pn">Dr. Priya S.</div><div class="pl">Cordyceps Unit · Ajmer</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal d2">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5 2 7L12 17l-6.5 4 2-7L2 9.5 9 9z"/></svg>
+        </div>
+        <blockquote>"Kisan hoon, traditional kheti mein loss ho raha tha. Sumoriya ke saath mushroom farming shuru ki — pehle hi cycle mein profit mila. Support team hamesha available hai."</blockquote>
+        <div class="testi-person">
+          <div class="avatar" style="background:#40916C">ML</div>
+          <div><div class="pn">Mohan L.</div><div class="pl">Oyster Unit · Nagaur</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CITIES ============================= -->
+<section class="section cities">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Our Network</span>
+      <h2 class="title">Rajasthan Mein Hamara Network</h2>
+    </div>
+    <div class="city-chips reveal">
+      <span class="city-chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/></svg> Jaipur</span>
+      <span class="city-chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/></svg> Sikar</span>
+      <span class="city-chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/></svg> Nagaur</span>
+      <span class="city-chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/></svg> Alwar</span>
+      <span class="city-chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/></svg> Ajmer</span>
+      <span class="city-chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/></svg> Tonk</span>
+    </div>
+    <p class="note reveal">Kisi aur city mein ho? <b>Koi baat nahi</b> — WhatsApp karo, hum pura Rajasthan serve karte hain.</p>
+  </div>
+</section>
+
+<!-- ============================= FAQ ============================= -->
+<section class="section faq">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">FAQs</span>
+      <h2 class="title">Aapke Sawaal — Humare Jawab</h2>
+    </div>
+    <div class="faq-list reveal" id="faqList">
+      <!-- items injected/used statically -->
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Kya mujhe pehle se mushroom farming ka experience chahiye?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Bilkul nahi. Hamare training program mein hum sab kuch sikha dete hain — theory aur hands-on practical dono. Process puri tarah beginner-friendly hai.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Buyback guarantee exactly kya hoti hai?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Aapka ugaya hua mushroom hum Sumoriya Organic khud khareedenge — written contract ke saath, 3 saal tak. Aapko koi buyer dhundna nahi padega.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Kitni jagah (space) chahiye setup ke liye?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Oyster kit ke liye 400–800 sq ft sufficient hai. Cordyceps ke liye climate-controlled room chahiye. Hum site visit karke exact requirements batate hain.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Investment recover hone mein kitna time lagta hai?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Oyster: approximately 6–8 cycles mein (8–12 months typical). Cordyceps: faster cycle, 30 days per batch. Exact timeline aapke setup size par depend karta hai.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Kya main yeh kisi aur ki zameen ya rented space mein kar sakta hoon?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Haan, rented space mein bhi ho sakta hai. Hum details guide karte hain. Consultation ke liye WhatsApp karo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Training program mein kya exactly sikhaya jata hai?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Setup process, mushroom biology basics, growing medium preparation, humidity/temperature control, harvesting techniques, quality grading aur buyback process — poora business model.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Kya EMI ya installment mein payment ho sakti hai?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Payment options ke baare mein hamare team se baat karo. WhatsApp par poochho — hum best possible arrangement karte hain.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Setup ke baad bhi support milega?
+          <span class="qicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Haan — dedicated account manager + WhatsApp support hamesha available. Aap kabhi bhi poochh sakte ho.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= ABOUT ============================= -->
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy reveal">
+      <span class="eyebrow">Kaun Hai Sumoriya?</span>
+      <h2 class="title" style="margin-bottom:24px">Ek Mission — Rajasthan Ko Aatmnirbhar Banana</h2>
+      <p>Sumoriya Organic Agro Gold India Pvt Ltd ki neev rakhi <b>Surendra Dodwariya</b> ne — Rajasthan ke ek entrepreneur jinhone indoor mushroom farming ko common log tak pahunchane ka sapna dekha.</p>
+      <p>Aaj hum ek properly registered private limited company hain, <b>350+ successful indoor units</b> ke saath, 6 cities mein — aur ye sirf shuruwaat hai.</p>
+      <p>Hamara mission simple hai: kisan, business owner aur income-seekers ko ek proven, guaranteed, end-to-end farming solution dena — jisme risk minimum ho aur return maximum.</p>
+      <p><b>Hum equipment nahi bechte. Hum aapki zindagi badalne mein partner bante hain.</b></p>
+      <div class="about-stats">
+        <div class="about-stat"><div class="n">350+</div><div class="l">Units Installed</div></div>
+        <div class="about-stat"><div class="n">6</div><div class="l">Cities Served</div></div>
+        <div class="about-stat"><div class="n">3 Saal</div><div class="l">Buyback Guarantee</div></div>
+        <div class="about-stat"><div class="n">1000+</div><div class="l">Log Trained</div></div>
+      </div>
+    </div>
+    <div class="about-founder reveal d1">
+      <span class="quote-mark">&rdquo;</span>
+      <blockquote>"Maine dekha hai logon ko safe investment ke naam par loot hote. Isiliye humne buyback guarantee di — kyunki humein apne model par poora bharosa hai."</blockquote>
+      <div class="who">
+        <div class="av">SD</div>
+        <div><div class="n">Surendra Dodwariya</div><div class="r">Founder, Sumoriya Organic Agro Gold</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT / LEAD FORM ============================= -->
+<section class="section contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-left reveal">
+      <span class="eyebrow">Free Consultation</span>
+      <h2>Ready Ho?<br><b>Abhi Shuru Karo.</b></h2>
+      <p class="contact-sub">Free consultation ke liye form bharo ya WhatsApp karo. Koi pressure nahi, koi commitment nahi. Bas ek message — aur hum aapko puri detail denge.</p>
+      <div class="magic-box">
+        <div class="ml">WhatsApp par type karo aur bhejo:</div>
+        <div class="mt">“MUSHROOM” <small>+91 93584 63311 par</small></div>
+      </div>
+      <div class="reassure">
+        <span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Response within 2 hours</span>
+        <span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> No sales pressure</span>
+        <span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m4 12 5 5L20 6" stroke-linecap="round" stroke-linejoin="round"/></svg> Free guidance</span>
+      </div>
+      <div class="contact-direct">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg> Direct call: <a href="tel:+919358463311">+91 93584 63311</a></span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12Z"/></svg> Serving all of Rajasthan</span>
+      </div>
+    </div>
+
+    <!-- LEAD FORM (connects to backend; falls back to WhatsApp) -->
+    <div class="lead-card reveal d1">
+      <div id="formWrap">
+        <h3>Free Consultation Book Karo</h3>
+        <p class="lc-sub">Apni detail bhejo — hamari team 2 ghante mein aapse contact karegi.</p>
+        <form id="leadForm" novalidate>
+          <div class="field">
+            <label for="lf-name">Aapka Naam <span class="req">*</span></label>
+            <input type="text" id="lf-name" name="name" placeholder="Poora naam" autocomplete="name">
+            <div class="form-err">Naam likhna zaroori hai.</div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="lf-phone">WhatsApp Number <span class="req">*</span></label>
+              <input type="tel" id="lf-phone" name="phone" placeholder="10-digit mobile" inputmode="numeric" autocomplete="tel">
+              <div class="form-err">Sahi 10-digit number daalein.</div>
+            </div>
+            <div class="field">
+              <label for="lf-city">Sheher</label>
+              <select id="lf-city" name="city">
+                <option value="">Choose karo</option>
+                <option>Jaipur</option><option>Sikar</option><option>Nagaur</option>
+                <option>Alwar</option><option>Ajmer</option><option>Tonk</option>
+                <option value="Other">Koi aur city</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="lf-interest">Kis Mein Interest Hai?</label>
+            <select id="lf-interest" name="interest">
+              <option value="Not sure">Abhi decide nahi kiya</option>
+              <option value="Oyster Kit">Oyster Mushroom Kit (₹5–7 Lakh)</option>
+              <option value="Cordyceps Kit">Cordyceps Militaris Kit (₹10 Lakh)</option>
+              <option value="Training">Sirf Training</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lf-msg">Message (optional)</label>
+            <textarea id="lf-msg" name="message" placeholder="Koi sawaal ya detail jo aap batana chahte ho..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-green btn-block" id="lf-submit">Free Consultation Book Karo</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+
+      <!-- success state -->
+      <div id="formSuccess" class="lead-success" style="display:none">
+        <div class="ok-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 id="successName">Shukriya!</h3>
+        <p id="successMsg">Aapki request mil gayi hai. Hamari team 2 ghante ke andar aapse WhatsApp par contact karegi.</p>
+        <a class="btn btn-gold btn-block" id="successWa" href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener">Abhi WhatsApp Par Baat Karo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="#40916C"/>
+          <path d="M24 13c-6.6 0-12 4.2-12 9.4 0 1 .8 1.6 1.9 1.6h20.2c1.1 0 1.9-.6 1.9-1.6C36 17.2 30.6 13 24 13Z" fill="#F4D03F"/>
+          <rect x="21.6" y="23.5" width="4.8" height="12" rx="2.4" fill="#F8F4EF"/>
+        </svg>
+        <span><span class="name">SUMORIYA ORGANIC</span><span class="tag">Agro Gold India Pvt Ltd</span></span>
+      </div>
+      <p class="f-about">Rajasthan ki trusted indoor mushroom farming company. End-to-end setup, training aur 3-saal buyback guarantee ke saath — aapki guaranteed income ka partner.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <div class="f-links">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#how">How It Works</a>
+        <a href="#training">Training</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <div class="f-contact">
+        📞 <a href="tel:+919358463311">+91 93584 63311</a><br>
+        💬 WhatsApp: <a href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener">Message Karo</a><br>
+        📍 Serving all of Rajasthan<br>
+        <span style="opacity:.7">Jaipur · Sikar · Nagaur · Alwar · Ajmer · Tonk</span>
+        <a class="btn btn-gold" href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener" style="padding:11px 22px">Free Consultation</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2025 Sumoriya Organic Agro Gold India Pvt Ltd. All rights reserved. · Registered in Rajasthan, India</div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a class="float-wa" href="https://wa.me/919358463311?text=MUSHROOM" target="_blank" rel="noopener" aria-label="WhatsApp par free consultation">
+  <span class="tip">Free Consultation</span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 6.3A8 8 0 0 0 4.9 17l-1 3.6 3.7-1A8 8 0 1 0 17.6 6.3Zm-5.6 12.2c-1.2 0-2.4-.3-3.4-.9l-.2-.1-2.2.6.6-2.1-.2-.2a6.6 6.6 0 1 1 5.4 2.7Zm3.7-4.9c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1a5.4 5.4 0 0 1-2.6-2.3c-.2-.3.2-.3.5-1 .1-.1 0-.3 0-.4l-.6-1.4c-.2-.4-.3-.3-.5-.3h-.4c-.1 0-.4.1-.6.3-.7.7-.6 1.7 0 2.9a8.8 8.8 0 0 0 3.4 3c1.5.6 1.8.5 2.2.5.4 0 1.2-.5 1.4-1 .2-.5.2-.9.1-1Z"/></svg>
+</a>
+<a class="float-call" href="tel:+919358463311" aria-label="Call now">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+</a>
+
+<script>
+/* ============================================================
+   SUMORIYA ORGANIC — INTERACTIONS
+   ============================================================ */
+(function(){
+  "use strict";
+  var WA = "https://wa.me/919358463311";
+
+  /* ---------- NAV: scrolled state ---------- */
+  var nav = document.getElementById('nav');
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 30); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* ---------- MOBILE MENU ---------- */
+  var burger = document.getElementById('hamburger'),
+      menu = document.getElementById('mobileMenu'),
+      backdrop = document.getElementById('backdrop');
+  function setMenu(open){
+    menu.classList.toggle('open', open);
+    backdrop.classList.toggle('show', open);
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+  backdrop.addEventListener('click', function(){ setMenu(false); });
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  /* ---------- SCROLL REVEAL ---------- */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* ---------- COUNTERS ---------- */
+  function animateCount(el){
+    var target = +el.getAttribute('data-count'), dur = 1500, start = performance.now();
+    function tick(now){
+      var p = Math.min((now-start)/dur, 1);
+      var eased = 1 - Math.pow(1-p, 3);
+      var val = Math.floor(eased*target);
+      el.textContent = val.toLocaleString('en-IN');
+      if(p<1) requestAnimationFrame(tick); else el.textContent = target.toLocaleString('en-IN');
+    }
+    requestAnimationFrame(tick);
+  }
+  var countersWrap = document.getElementById('counters'), counted = false;
+  var cio = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && !counted){
+        counted = true;
+        countersWrap.querySelectorAll('[data-count]').forEach(animateCount);
+      }
+    });
+  }, {threshold:0.4});
+  if(countersWrap) cio.observe(countersWrap);
+
+  /* ---------- ACTIVE NAV ON SCROLL ---------- */
+  var sections = ['home','products','how','training','about','contact']
+    .map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navAnchors = document.querySelectorAll('.nav-links a');
+  var sio = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var id = e.target.id;
+        navAnchors.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#'+id);
+        });
+      }
+    });
+  }, {threshold:0.5});
+  sections.forEach(function(s){ sio.observe(s); });
+
+  /* ---------- TICKER: duplicate for seamless loop ---------- */
+  var ticker = document.getElementById('ticker');
+  if(ticker){ ticker.appendChild(ticker.firstElementChild.cloneNode(true)); }
+
+  /* ---------- FAQ ACCORDION ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      // close others
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other!==item){ other.classList.remove('open'); other.querySelector('.faq-a').style.maxHeight=null; other.querySelector('.faq-q').setAttribute('aria-expanded','false'); }
+      });
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', !isOpen);
+      ans.style.maxHeight = isOpen ? null : ans.scrollHeight + 'px';
+    });
+  });
+
+  /* ---------- EARNINGS CALCULATOR ---------- */
+  var KITS = {
+    oyster: {
+      cycleLabel:'Har 45 Din', cyclePer:75000,
+      monthPer:50000, yearPer:600000,
+      note:'Oyster: 1 unit = ₹75,000 har 45 din. (~₹50,000 per month per unit)',
+      title:'Oyster Kit — Estimated Earnings',
+      labels:['Har 45 Din','Har Mahina','Har Saal','3 Saal Total Earnings'],
+      msg:'OYSTER KIT'
+    },
+    cordy: {
+      cycleLabel:'Har 30 Din', cyclePer:85000,
+      sixPer:510000, yearPer:1020000,
+      note:'Cordyceps: 1 unit = ₹85,000 har 30 din (monthly cycle).',
+      title:'Cordyceps Kit — Estimated Earnings',
+      labels:['Har 30 Din','6 Mahine','Har Saal','3 Saal Total Earnings'],
+      msg:'CORDYCEPS KIT'
+    }
+  };
+  var curKit = 'oyster';
+  var range = document.getElementById('unitRange'),
+      unitVal = document.getElementById('unitVal'),
+      kitNote = document.getElementById('kitNote'),
+      resTitle = document.getElementById('resTitle');
+  function inr(n){ return '₹' + Math.round(n).toLocaleString('en-IN'); }
+  function setRangeFill(){
+    var p = (range.value-1)/(10-1)*100;
+    range.style.setProperty('--p', p + '%');
+  }
+  function calc(){
+    var u = +range.value, k = KITS[curKit];
+    unitVal.textContent = u;
+    setRangeFill();
+    kitNote.textContent = k.note;
+    resTitle.textContent = k.title;
+    for(var i=1;i<=4;i++){ document.getElementById('rk'+i).textContent = k.labels[i-1]; }
+    if(curKit==='oyster'){
+      document.getElementById('rv1').textContent = inr(k.cyclePer*u);
+      document.getElementById('rv2').textContent = inr(k.monthPer*u);
+      document.getElementById('rv3').textContent = inr(k.yearPer*u);
+      document.getElementById('rv4').textContent = inr(k.yearPer*u*3);
+    } else {
+      document.getElementById('rv1').textContent = inr(k.cyclePer*u);
+      document.getElementById('rv2').textContent = inr(k.sixPer*u);
+      document.getElementById('rv3').textContent = inr(k.yearPer*u);
+      document.getElementById('rv4').textContent = inr(k.yearPer*u*3);
+    }
+    document.getElementById('calcCta').href = WA + '?text=' + encodeURIComponent(k.msg + ' - ' + u + ' unit(s) ke baare mein jaanna hai');
+  }
+  range.addEventListener('input', calc);
+  document.querySelectorAll('.calc-tab').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      document.querySelectorAll('.calc-tab').forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active'); tab.setAttribute('aria-selected','true');
+      curKit = tab.getAttribute('data-kit');
+      calc();
+    });
+  });
+  calc();
+
+  /* ---------- LEAD FORM: backend POST + WhatsApp fallback ---------- */
+  var form = document.getElementById('leadForm'),
+      statusEl = document.getElementById('formStatus'),
+      submitBtn = document.getElementById('lf-submit'),
+      formWrap = document.getElementById('formWrap'),
+      successWrap = document.getElementById('formSuccess');
+
+  function field(id){ return document.getElementById(id); }
+  function markInvalid(input, bad){ input.closest('.field').classList.toggle('invalid', bad); }
+
+  function validate(){
+    var ok = true;
+    var name = field('lf-name'), phone = field('lf-phone');
+    if(!name.value.trim()){ markInvalid(name,true); ok=false; } else markInvalid(name,false);
+    var digits = phone.value.replace(/\D/g,'');
+    if(digits.length < 10){ markInvalid(phone,true); ok=false; } else markInvalid(phone,false);
+    return ok;
+  }
+
+  function waFallback(payload){
+    var text = "Naya Lead — Sumoriya%0A"
+      + "Naam: " + payload.name + "%0A"
+      + "Phone: " + payload.phone + "%0A"
+      + (payload.city ? "Sheher: " + payload.city + "%0A" : "")
+      + "Interest: " + payload.interest
+      + (payload.message ? "%0AMessage: " + payload.message : "");
+    return WA + "?text=" + encodeURIComponent(text).replace(/%2520/g,'%20');
+  }
+
+  function showSuccess(name, online){
+    formWrap.style.display = 'none';
+    successWrap.style.display = 'block';
+    document.getElementById('successName').textContent = 'Shukriya, ' + (name.split(' ')[0] || '') + '!';
+    document.getElementById('successMsg').textContent = online
+      ? 'Aapki request humein mil gayi hai. Hamari team 2 ghante ke andar aapse WhatsApp par contact karegi.'
+      : 'Aapko WhatsApp par redirect kiya ja raha hai — wahan "Send" daba dein taaki hamari team aapse contact kar sake.';
+  }
+
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    if(!validate()){ statusEl.textContent = 'Kripya highlighted fields theek karein.'; return; }
+    var payload = {
+      name: field('lf-name').value.trim(),
+      phone: field('lf-phone').value.trim(),
+      city: field('lf-city').value,
+      interest: field('lf-interest').value,
+      message: field('lf-msg').value.trim()
+    };
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Bhej rahe hain...';
+    statusEl.textContent = '';
+
+    fetch('/api/leads', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(payload)
+    })
+    .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
+    .then(function(){ showSuccess(payload.name, true); })
+    .catch(function(){
+      // No backend (e.g. static hosting) -> open WhatsApp with details
+      var url = waFallback(payload);
+      document.getElementById('successWa').href = url;
+      showSuccess(payload.name, false);
+      window.open(url, '_blank');
+    })
+    .finally(function(){
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Free Consultation Book Karo';
+    });
+  });
+
+  // live-clear invalid state
+  ['lf-name','lf-phone'].forEach(function(id){
+    field(id).addEventListener('input', function(){ markInvalid(this,false); });
+  });
+
+  /* ---------- YEAR ---------- */
+})();
+</script>
+</body>
+</html>

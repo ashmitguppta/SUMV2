@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Leads Dashboard — Sumoriya Organic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#2D6A4F; --gold:#D4A017; --cream:#F8F4EF; --dark:#1A1A1A;
+    --white:#FFFFFF; --green-light:#40916C; --gold-light:#F4D03F;
+    --shadow:0 4px 24px rgba(0,0,0,0.08); --radius:12px; --radius-btn:50px;
+    --line:#E7E1D8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Poppins',sans-serif;background:var(--cream);color:var(--dark);
+    min-height:100vh;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+
+  /* ---------- LOGIN GATE ---------- */
+  #gate{
+    position:fixed;inset:0;background:var(--green);
+    display:flex;align-items:center;justify-content:center;padding:24px;z-index:50;
+  }
+  .gate-card{
+    background:var(--white);border-radius:16px;box-shadow:var(--shadow);
+    padding:40px 32px;width:100%;max-width:380px;text-align:center;
+  }
+  .gate-card .mark{font-family:'Anton',sans-serif;color:var(--green);font-size:1.6rem;letter-spacing:.5px}
+  .gate-card .sub{font-size:.75rem;color:#8a8a8a;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px}
+  .gate-card h1{font-size:1.1rem;font-weight:600;margin-bottom:6px}
+  .gate-card p{font-size:.85rem;color:#666;margin-bottom:20px}
+  .gate-card input{
+    width:100%;padding:14px 16px;border:2px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:1rem;text-align:center;letter-spacing:4px;margin-bottom:14px;
+  }
+  .gate-card input:focus{outline:none;border-color:var(--green-light)}
+  .btn{
+    display:inline-block;border:none;cursor:pointer;font-family:inherit;font-weight:600;
+    padding:13px 26px;border-radius:var(--radius-btn);font-size:.95rem;transition:transform .15s,box-shadow .15s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:var(--green);width:100%}
+  .btn-green{background:var(--green);color:var(--white)}
+  .btn-ghost{background:transparent;border:2px solid var(--line);color:var(--dark);padding:11px 22px}
+  .gate-err{color:#c0392b;font-size:.82rem;min-height:18px;margin-top:4px}
+  .gate-hint{margin-top:18px;font-size:.72rem;color:#aaa}
+
+  /* ---------- APP SHELL ---------- */
+  #app{display:none}
+  header.topbar{
+    background:var(--green);color:var(--white);padding:18px 24px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  }
+  .topbar .brand{font-family:'Anton',sans-serif;font-size:1.3rem;letter-spacing:.5px;line-height:1}
+  .topbar .brand small{display:block;font-family:'Poppins';font-weight:400;font-size:.62rem;letter-spacing:2px;opacity:.8;margin-top:3px}
+  .topbar .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .pill{background:rgba(255,255,255,.14);padding:6px 14px;border-radius:50px;font-size:.78rem;font-weight:500}
+  .topbar .btn{padding:9px 18px;font-size:.82rem}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 24px 60px}
+
+  /* ---------- STAT CARDS ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+  .stat{
+    background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:20px 22px;border-left:5px solid var(--gold);
+  }
+  .stat .label{font-size:.74rem;text-transform:uppercase;letter-spacing:1px;color:#8a8a8a;font-weight:600}
+  .stat .num{font-family:'Anton',sans-serif;font-size:2.4rem;color:var(--green);line-height:1.1;margin-top:6px}
+  .stat.alt{border-left-color:var(--green)}
+  .stat.alt2{border-left-color:var(--green-light)}
+  .stat.alt3{border-left-color:#b97fd4}
+
+  /* ---------- TABLE CARD ---------- */
+  .panel{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  .panel-head{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:18px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap;
+  }
+  .panel-head h2{font-size:1.05rem;font-weight:600}
+  .panel-head .right{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .search{
+    padding:9px 14px;border:2px solid var(--line);border-radius:50px;font-family:inherit;font-size:.85rem;min-width:180px;
+  }
+  .search:focus{outline:none;border-color:var(--green-light)}
+
+  .table-scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:760px}
+  th,td{text-align:left;padding:13px 18px;font-size:.86rem;border-bottom:1px solid var(--line);vertical-align:top}
+  th{
+    background:var(--cream);font-weight:600;text-transform:uppercase;letter-spacing:.5px;
+    font-size:.7rem;color:#7a7a7a;position:sticky;top:0;
+  }
+  tbody tr:hover{background:#fbf8f3}
+  td .name{font-weight:600}
+  td .msg{color:#666;max-width:280px;font-size:.8rem}
+  .tag{display:inline-block;padding:3px 11px;border-radius:50px;font-size:.72rem;font-weight:600;white-space:nowrap}
+  .tag-oyster{background:#e6f4ec;color:var(--green)}
+  .tag-cord{background:#f3e9fb;color:#7d3fae}
+  .tag-train{background:#fdf3dd;color:#9a7400}
+  .tag-other{background:#eee;color:#777}
+  .row-actions{display:flex;gap:8px;white-space:nowrap}
+  .ico-btn{
+    display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;
+    border:1px solid var(--line);transition:transform .12s,background .12s;
+  }
+  .ico-btn:hover{transform:translateY(-2px)}
+  .ico-btn.wa{background:#25D366;border-color:#25D366}
+  .ico-btn.call{background:var(--green);border-color:var(--green)}
+  .ico-btn svg{width:16px;height:16px;fill:#fff}
+  .time{color:#9a9a9a;font-size:.76rem;white-space:nowrap}
+
+  /* ---------- EMPTY / LOADING ---------- */
+  .empty,.loading{padding:60px 24px;text-align:center;color:#9a9a9a}
+  .empty .big{font-family:'Anton',sans-serif;font-size:1.4rem;color:var(--green);margin-bottom:8px}
+  .empty p{font-size:.9rem;max-width:420px;margin:0 auto}
+  .spinner{
+    width:34px;height:34px;border:4px solid var(--line);border-top-color:var(--green);
+    border-radius:50%;margin:0 auto 14px;animation:spin .8s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .foot-note{margin-top:18px;font-size:.74rem;color:#a8a8a8;text-align:center;line-height:1.6}
+
+  @media (max-width:760px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat .num{font-size:2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ====================== LOGIN GATE ====================== -->
+<div id="gate">
+  <div class="gate-card">
+    <div class="mark">SUMORIYA ORGANIC</div>
+    <div class="sub">Agro Gold India Pvt Ltd</div>
+    <h1>Leads Dashboard</h1>
+    <p>Team access only. Enter the passcode to continue.</p>
+    <input id="passcode" type="password" inputmode="numeric" placeholder="••••" maxlength="12" autocomplete="off">
+    <button class="btn btn-gold" id="loginBtn">Dashboard Kholo</button>
+    <div class="gate-err" id="gateErr"></div>
+    <div class="gate-hint">Demo passcode: <strong>2025</strong></div>
+  </div>
+</div>
+
+<!-- ====================== APP ====================== -->
+<div id="app">
+  <header class="topbar">
+    <div class="brand">SUMORIYA ORGANIC<small>LEADS DASHBOARD</small></div>
+    <div class="tools">
+      <span class="pill" id="lastSync">—</span>
+      <button class="btn btn-gold" id="refreshBtn">Refresh</button>
+      <button class="btn btn-ghost" id="logoutBtn" style="color:#fff;border-color:rgba(255,255,255,.4)">Logout</button>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <!-- STAT CARDS -->
+    <div class="stats">
+      <div class="stat alt"><div class="label">Total Leads</div><div class="num" id="sTotal">0</div></div>
+      <div class="stat"><div class="label">Aaj Ke Leads</div><div class="num" id="sToday">0</div></div>
+      <div class="stat alt2"><div class="label">Oyster Interest</div><div class="num" id="sOyster">0</div></div>
+      <div class="stat alt3"><div class="label">Cordyceps Interest</div><div class="num" id="sCord">0</div></div>
+    </div>
+
+    <!-- TABLE -->
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Captured Leads</h2>
+        <div class="right">
+          <input class="search" id="search" type="search" placeholder="Search naam / phone / sheher...">
+          <button class="btn btn-green" id="csvBtn" style="padding:9px 18px;font-size:.82rem">Export CSV</button>
+        </div>
+      </div>
+
+      <div id="loading" class="loading">
+        <div class="spinner"></div>
+        Leads load ho rahe hain...
+      </div>
+
+      <div id="emptyState" class="empty" style="display:none">
+        <div class="big">Abhi tak koi lead nahi</div>
+        <p>Jab koi visitor website ke contact form se request bhejega, woh yahan turant dikhega. Form test karne ke liye website kholo aur consultation request bhejo.</p>
+      </div>
+
+      <div class="table-scroll" id="tableWrap" style="display:none">
+        <table>
+          <thead>
+            <tr>
+              <th>Naam</th>
+              <th>Phone</th>
+              <th>Sheher</th>
+              <th>Interest</th>
+              <th>Message</th>
+              <th>Time</th>
+              <th>Contact</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="foot-note">
+      Auto-refresh har 30 second. &nbsp;|&nbsp; Demo passcode gate is client-side only — see README for production auth.
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  var WA = 'https://wa.me/91';
+  var PASSCODE = '2025';                 // demo only — replace with real server auth in production
+  var SS_KEY = 'sumoriya_admin_ok';
+  var POLL_MS = 30000;
+
+  var allLeads = [];
+  var pollTimer = null;
+
+  /* ---------- GATE ---------- */
+  var gate = document.getElementById('gate');
+  var app  = document.getElementById('app');
+
+  function unlock(){
+    gate.style.display = 'none';
+    app.style.display = 'block';
+    loadLeads();
+    pollTimer = setInterval(loadLeads, POLL_MS);
+  }
+
+  function tryLogin(){
+    var val = document.getElementById('passcode').value.trim();
+    if(val === PASSCODE){
+      try{ sessionStorage.setItem(SS_KEY,'1'); }catch(e){}
+      unlock();
+    } else {
+      document.getElementById('gateErr').textContent = 'Galat passcode. Dobara try karein.';
+      document.getElementById('passcode').value = '';
+    }
+  }
+
+  document.getElementById('loginBtn').addEventListener('click', tryLogin);
+  document.getElementById('passcode').addEventListener('keydown', function(e){
+    if(e.key === 'Enter') tryLogin();
+  });
+
+  document.getElementById('logoutBtn').addEventListener('click', function(){
+    try{ sessionStorage.removeItem(SS_KEY); }catch(e){}
+    if(pollTimer) clearInterval(pollTimer);
+    location.reload();
+  });
+
+  // already authed this session?
+  try{ if(sessionStorage.getItem(SS_KEY) === '1') unlock(); }catch(e){}
+
+  /* ---------- DATA ---------- */
+  function loadLeads(){
+    fetch('/api/leads', { headers:{'Accept':'application/json'} })
+      .then(function(r){ if(!r.ok) throw new Error('bad'); return r.json(); })
+      .then(function(data){
+        allLeads = (data && data.leads) ? data.leads : [];
+        render();
+        stamp();
+      })
+      .catch(function(){
+        document.getElementById('loading').style.display = 'none';
+        document.getElementById('tableWrap').style.display = 'none';
+        var empty = document.getElementById('emptyState');
+        empty.style.display = 'block';
+        empty.querySelector('.big').textContent = 'Backend se connect nahi ho paaya';
+        empty.querySelector('p').textContent = 'Server chal raha hai? Terminal mein "node server.js" run karke is page ko localhost:3000/admin par kholein.';
+      });
+  }
+
+  function stamp(){
+    var d = new Date();
+    var hh = String(d.getHours()).padStart(2,'0');
+    var mm = String(d.getMinutes()).padStart(2,'0');
+    document.getElementById('lastSync').textContent = 'Synced ' + hh + ':' + mm;
+  }
+
+  /* ---------- HELPERS ---------- */
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+
+  function digits(p){ return String(p||'').replace(/[^\d]/g,''); }
+
+  function waNumber(p){
+    var d = digits(p);
+    if(d.length === 10) d = '91' + d;          // add India code if missing
+    return 'https://wa.me/' + d + '?text=' + encodeURIComponent('Namaste! Sumoriya Organic se baat — aapki mushroom farming consultation ke baare mein.');
+  }
+
+  function interestTag(v){
+    var t = (v||'').toLowerCase();
+    if(t.indexOf('oyster') > -1) return '<span class="tag tag-oyster">Oyster Kit</span>';
+    if(t.indexOf('cordyceps') > -1) return '<span class="tag tag-cord">Cordyceps Kit</span>';
+    if(t.indexOf('training') > -1) return '<span class="tag tag-train">Training</span>';
+    if(!v) return '<span class="tag tag-other">—</span>';
+    return '<span class="tag tag-other">' + esc(v) + '</span>';
+  }
+
+  function fmtTime(iso){
+    if(!iso) return '—';
+    var d = new Date(iso);
+    if(isNaN(d)) return esc(iso);
+    var now = new Date();
+    var sameDay = d.toDateString() === now.toDateString();
+    var time = d.toLocaleTimeString('en-IN', {hour:'2-digit', minute:'2-digit'});
+    if(sameDay) return 'Aaj, ' + time;
+    var date = d.toLocaleDateString('en-IN', {day:'2-digit', month:'short'});
+    return date + ', ' + time;
+  }
+
+  function isToday(iso){
+    var d = new Date(iso);
+    return !isNaN(d) && d.toDateString() === new Date().toDateString();
+  }
+
+  /* ---------- RENDER ---------- */
+  function render(){
+    document.getElementById('loading').style.display = 'none';
+
+    // stats (computed on full set, not filtered)
+    var total = allLeads.length;
+    var today = allLeads.filter(function(l){ return isToday(l.createdAt); }).length;
+    var oyster = allLeads.filter(function(l){ return (l.interest||'').toLowerCase().indexOf('oyster') > -1; }).length;
+    var cord = allLeads.filter(function(l){ return (l.interest||'').toLowerCase().indexOf('cordyceps') > -1; }).length;
+    document.getElementById('sTotal').textContent = total;
+    document.getElementById('sToday').textContent = today;
+    document.getElementById('sOyster').textContent = oyster;
+    document.getElementById('sCord').textContent = cord;
+
+    // apply search filter
+    var q = (document.getElementById('search').value || '').toLowerCase().trim();
+    var rows = allLeads.filter(function(l){
+      if(!q) return true;
+      return (l.name||'').toLowerCase().indexOf(q) > -1
+          || (l.phone||'').toLowerCase().indexOf(q) > -1
+          || (l.city||'').toLowerCase().indexOf(q) > -1
+          || (l.interest||'').toLowerCase().indexOf(q) > -1;
+    });
+
+    var tableWrap = document.getElementById('tableWrap');
+    var empty = document.getElementById('emptyState');
+
+    if(total === 0){
+      tableWrap.style.display = 'none';
+      empty.style.display = 'block';
+      return;
+    }
+    empty.style.display = 'none';
+    tableWrap.style.display = 'block';
+
+    var waIcon = '<svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.027z"/></svg>';
+    var callIcon = '<svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.15 15.15 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.24 1.05l-2.21 2.17z"/></svg>';
+
+    var html = '';
+    rows.forEach(function(l){
+      html += '<tr>'
+        + '<td><span class="name">' + esc(l.name) + '</span></td>'
+        + '<td>' + esc(l.phone) + '</td>'
+        + '<td>' + (l.city ? esc(l.city) : '—') + '</td>'
+        + '<td>' + interestTag(l.interest) + '</td>'
+        + '<td class="msg">' + (l.message ? esc(l.message) : '<span style="color:#bbb">—</span>') + '</td>'
+        + '<td class="time">' + fmtTime(l.createdAt) + '</td>'
+        + '<td><div class="row-actions">'
+        +   '<a class="ico-btn wa" title="WhatsApp" target="_blank" rel="noopener" href="' + waNumber(l.phone) + '">' + waIcon + '</a>'
+        +   '<a class="ico-btn call" title="Call" href="tel:+' + (digits(l.phone).length===10 ? '91'+digits(l.phone) : digits(l.phone)) + '">' + callIcon + '</a>'
+        + '</div></td>'
+        + '</tr>';
+    });
+
+    if(rows.length === 0){
+      html = '<tr><td colspan="7" style="text-align:center;color:#aaa;padding:40px">Is search ke liye koi lead nahi mila.</td></tr>';
+    }
+    document.getElementById('tbody').innerHTML = html;
+  }
+
+  document.getElementById('search').addEventListener('input', render);
+  document.getElementById('refreshBtn').addEventListener('click', loadLeads);
+
+  /* ---------- CSV EXPORT ---------- */
+  document.getElementById('csvBtn').addEventListener('click', function(){
+    if(!allLeads.length){ alert('Export karne ke liye abhi koi lead nahi hai.'); return; }
+    var cols = ['Name','Phone','City','Interest','Message','Created At'];
+    function cell(v){
+      v = String(v == null ? '' : v).replace(/"/g,'""');
+      return '"' + v + '"';
+    }
+    var lines = [cols.map(cell).join(',')];
+    allLeads.forEach(function(l){
+      lines.push([l.name, l.phone, l.city, l.interest, l.message, l.createdAt].map(cell).join(','));
+    });
+    var blob = new Blob([lines.join('\n')], {type:'text/csv;charset=utf-8'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'sumoriya-leads-' + new Date().toISOString().slice(0,10) + '.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  });
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sample0001",
+    "name": "Ramesh Choudhary",
+    "phone": "+91 94140 22188",
+    "city": "Jaipur",
+    "interest": "Oyster Kit",
+    "message": "400 sq ft space hai, setup cost aur buyback ke baare mein detail chahiye.",
+    "createdAt": "2026-06-29T04:35:00.000Z"
+  },
+  {
+    "id": "sample0002",
+    "name": "Dr. Priya Saini",
+    "phone": "+91 98290 71540",
+    "city": "Ajmer",
+    "interest": "Cordyceps Kit",
+    "message": "Medical practice ke saath passive income chahiye. ROI timeline?",
+    "createdAt": "2026-06-29T06:10:00.000Z"
+  },
+  {
+    "id": "sample0003",
+    "name": "Mohan Lal Jat",
+    "phone": "+91 99280 33476",
+    "city": "Nagaur",
+    "interest": "Training Program",
+    "message": "JAGRUTI tour kab Nagaur aa raha hai?",
+    "createdAt": "2026-06-29T07:55:00.000Z"
+  },
+  {
+    "id": "sample0004",
+    "name": "Sunita Agarwal",
+    "phone": "+91 70140 88652",
+    "city": "Sikar",
+    "interest": "General Enquiry",
+    "message": "",
+    "createdAt": "2026-06-28T13:20:00.000Z"
+  }
+]

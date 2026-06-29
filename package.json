@@ -1,0 +1,23 @@
+{
+  "name": "sumoriya-organic",
+  "version": "1.0.0",
+  "description": "Marketing website + lead-capture backend for Sumoriya Organic Agro Gold India Pvt Ltd (indoor mushroom farming, Rajasthan).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": [
+    "mushroom-farming",
+    "rajasthan",
+    "landing-page",
+    "lead-capture",
+    "vanilla-js"
+  ],
+  "author": "Sumoriya Organic Agro Gold India Pvt Ltd",
+  "license": "UNLICENSED",
+  "private": true
+}
